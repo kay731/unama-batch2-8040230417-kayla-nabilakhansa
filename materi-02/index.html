@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pendaftaran Workshop</title>
+  
+</head>
+<body>
+  <header>
+    <h1>Workshop Web Dasar</h1>
+    <nav aria-label="Navigasi workshop"><a href="#jadwal">Jadwal</a> · <a href="#media">Media</a> · <a href="#daftar">Daftar</a></nav>
+  </header>
+  <main>
+    <section id="jadwal">
+      <h2>Agenda workshop</h2>
+      <table>
+        <caption>Jadwal tiga sesi</caption>
+        <thead><tr><th scope="col">Waktu</th><th scope="col">Topik</th></tr></thead>
+        <tbody><tr><td>09.00</td><td>HTML semantik</td></tr><tr><td>10.00</td><td>CSS responsif</td></tr><tr><td>11.00</td><td>Praktik mandiri</td></tr></tbody>
+      </table>
+    </section>
+    <section id="media">
+      <h2>Media workshop</h2>
+      <p>Audio pembuka</p>
+      <audio controls src="assets/pembuka.wav"></audio>
+      <p>Video agenda</p>
+      <video controls width="480" src="assets/agenda.webm"></video>
+    </section>
+    <section id="daftar">
+      <h2>Formulir pendaftaran</h2>
+      <p>Gunakan data contoh untuk mencoba formulir.</p>
+      <form action="terimakasih.html" method="get">
+        <p><label for="nama">Nama</label><br><input id="nama" name="nama" placeholder="Contoh: Kayla NabilaKhansa" required></p>
+        <p><label for="email">Email</label><br><input id="email" name="email" type="email" required></p>
+        <p><label for="kelas">Kelas</label><br><select id="kelas" name="kelas" required><option value="">Pilih kelas</option><option>HTML</option><option>CSS</option></select></p>
+        <fieldset><legend>Tipe peserta</legend>
+          <label><input type="radio" name="tipe" value="mahasiswa" required> Mahasiswa</label>
+          <label><input type="radio" name="tipe" value="umum"> Umum</label>
+        </fieldset>
+        <p><label><input type="checkbox" name="setuju" required> Saya menyetujui aturan workshop</label></p>
+        <button>Kirim pendaftaran</button>
+      </form>
+    </section>
+  </main>
+  <footer><p>Workshop Kampus · UNAMA Batch 2</p></footer>
+</body>
+</html>

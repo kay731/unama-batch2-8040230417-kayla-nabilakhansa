@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Checklist Workshop - Kayla NabilaKhansa</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Checklist Workshop</h1>
+    <form>
+      <label for="judul">Judul item</label>
+      <div class="baris"><input id="judul" name="judul" placeholder="Siapkan laptop"><button>Tambah</button></div>
+    </form>
+    <p id="pesan" role="status"></p>
+    <ul id="daftar" aria-label="Item persiapan"></ul>
+    <p id="kosong">Belum ada item persiapan.</p>
+    <p id="aktif" aria-live="polite">0 item aktif</p>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

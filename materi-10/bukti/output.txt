@@ -1,0 +1,55 @@
+> node pengguna.js 1
+Callback: mulai
+Callback: kode sinkron berlanjut
+Callback: selesai
+Promise: resolve
+Promise: selesai
+Promise: reject
+Promise: selesai
+Kayla Asyilaf | kayla@example.com
+Pencarian selesai.
+
+> node pengguna.js 2
+Callback: mulai
+Callback: kode sinkron berlanjut
+Callback: selesai
+Promise: resolve
+Promise: selesai
+Promise: reject
+Promise: selesai
+Kayla NabilaKhansa | kayla.nabilakhansa@example.com
+Pencarian selesai.
+
+> node pengguna.js 9999
+Callback: mulai
+Callback: kode sinkron berlanjut
+Callback: selesai
+Promise: resolve
+Promise: selesai
+Promise: reject
+Promise: selesai
+Pengguna tidak ditemukan (404).
+Pencarian selesai.
+
+> node pengguna.js abc
+Callback: mulai
+Callback: kode sinkron berlanjut
+Callback: selesai
+Promise: resolve
+Promise: selesai
+Promise: reject
+Promise: selesai
+ID harus bilangan bulat positif.
+Pencarian selesai.
+
+> node pengguna.js 1 --offline
+Callback: mulai
+Callback: kode sinkron berlanjut
+Callback: selesai
+Promise: resolve
+Promise: selesai
+Promise: reject
+Promise: selesai
+Permintaan gagal: Gangguan jaringan
+Pencarian selesai.
+

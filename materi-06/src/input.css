@@ -1,0 +1,8 @@
+@import "tailwindcss";
+@source "./index.html";
+@plugin "@tailwindcss/forms";
+@custom-variant dark (&:where(.dark, .dark *));
+@theme {
+  --color-brand-600: #8a345f;
+  --color-brand-800: #68264a;
+}

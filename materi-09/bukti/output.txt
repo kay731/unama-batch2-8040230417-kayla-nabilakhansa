@@ -1,0 +1,12 @@
+> node perpustakaan.js
+BK-001 | Dasar Web | 7 hari
+BK-002 | Panduan JavaScript | 3 hari
+BK-001 true
+ABC false
+Method dibagi melalui prototype: true
+Ditolak: buku belum dipinjam
+Berhasil dipinjam
+Ditolak: buku sedang dipinjam
+Berhasil dikembalikan
+Berhasil dipinjam
+

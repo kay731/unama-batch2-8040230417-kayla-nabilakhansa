@@ -1,0 +1,9 @@
+> node tiket.js
+2 tiket dipesan
+Sesi A: sisa 3 tiket | Sesi B: sisa 3 tiket
+Pesanan ditolak | Sesi A: sisa 3 tiket
+Pesanan ditolak | Sesi B: sisa 3 tiket
+Deklarasi sebelum definisi berhasil
+Ekspresi const sebelum inisialisasi: ReferenceError
+Ekspresi sesudah inisialisasi berhasil
+

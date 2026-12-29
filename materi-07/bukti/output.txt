@@ -1,0 +1,22 @@
+> node kasir.js
+Tersedia: Roti, Susu, Teh, Buah
+
+Anggota
+Roti × 2 Rp40.000
+Susu × 1 Rp15.000
+Subtotal Rp55.000 | Diskon Rp5.500 | Total Rp49.500
+
+Nonanggota
+Roti × 2 Rp40.000
+Susu × 1 Rp15.000
+Subtotal Rp55.000 | Diskon Rp0 | Total Rp55.000
+
+Anggota
+Roti × 2 Rp40.000
+Subtotal Rp40.000 | Diskon Rp0 | Total Rp40.000
+Produk atau jumlah tidak valid: ""
+Produk atau jumlah tidak valid: "abc"
+Produk atau jumlah tidak valid: "0"
+Produk atau jumlah tidak valid: "-1"
+Produk atau jumlah tidak valid: "1.5"
+

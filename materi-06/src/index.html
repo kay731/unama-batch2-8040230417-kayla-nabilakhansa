@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Form Pendaftaran - Kayla NabilaKhansa</title>
+  <link rel="stylesheet" href="output.css">
+</head>
+<body>
+  <main class="min-h-screen bg-pink-50 px-4 py-10 text-fuchsia-950 dark:bg-[#291527] dark:text-white">
+    <section class="mx-auto max-w-xl rounded-2xl border border-pink-200 bg-white p-6 shadow-sm dark:border-[#69445e] dark:bg-[#3b2035]">
+      <header class="flex flex-wrap items-start justify-between gap-3">
+        <h1 class="font-serif text-3xl font-semibold">Form Pendaftaran</h1>
+        <button id="tema" type="button" aria-pressed="false" class="rounded-lg border px-3 py-1 hover:bg-pink-100 focus-visible:outline-2 dark:hover:bg-[#604258]">Mode gelap</button>
+      </header>
+      <form class="mt-6 space-y-4">
+        <label class="block">Nama
+          <input name="nama" placeholder="Contoh: Kayla NabilaKhansa" required class="mt-1 block w-full rounded-lg placeholder:text-slate-500 dark:placeholder:text-pink-200/75 focus-visible:outline-2 focus-visible:outline-brand-600 dark:border-[#885c79] dark:bg-[#4a2c42]">
+        </label>
+        <label class="block">Email
+          <input name="email" type="email" required placeholder="nama@example.com" aria-describedby="bantuan-email" class="mt-1 block w-full rounded-lg placeholder:text-slate-500 dark:placeholder:text-pink-200/75 not-placeholder-shown:invalid:border-red-600 focus-visible:outline-2 focus-visible:outline-brand-600 dark:border-[#885c79] dark:bg-[#4a2c42]">
+        </label>
+        <p id="bantuan-email" class="text-sm text-slate-600 dark:text-slate-300">Gunakan format seperti nama@example.com.</p>
+        <label class="block">Pilihan kelas
+          <select name="kelas" required class="mt-1 block w-full rounded-lg focus-visible:outline-2 focus-visible:outline-brand-600 dark:border-[#885c79] dark:bg-[#4a2c42]">
+            <option value="">Pilih kelas</option><option>HTML</option><option>Tailwind CSS</option>
+            <option disabled class="disabled:text-slate-500">React (penuh)</option>
+          </select>
+        </label>
+        <label class="flex items-center gap-2">
+          <input type="checkbox" required class="rounded text-brand-600 focus-visible:outline-2 dark:border-[#885c79] dark:bg-[#4a2c42]"> Saya menyetujui aturan kelas
+        </label>
+        <button class="rounded-lg bg-brand-600 px-4 py-2 font-semibold text-white hover:bg-brand-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-600">Daftar</button>
+        <p id="hasil" role="status"></p>
+      </form>
+    </section>
+  </main>
+  <script>
+    const tombol = document.querySelector('#tema');
+    tombol.addEventListener('click', () => {
+      const gelap = document.documentElement.classList.toggle('dark');
+      tombol.setAttribute('aria-pressed', String(gelap));
+      tombol.textContent = gelap ? 'Mode terang' : 'Mode gelap';
+    });
+    document.querySelector('form').addEventListener('submit', event => {
+      event.preventDefault();
+      document.querySelector('#hasil').textContent = 'Pendaftaran contoh berhasil.';
+    });
+  </script>
+</body>
+</html>

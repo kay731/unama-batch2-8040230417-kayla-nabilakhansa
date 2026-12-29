@@ -1,0 +1,14 @@
+[
+  {
+    "id": "awal-1",
+    "name": "Kayla Asyilaf",
+    "email": "kayla@example.com",
+    "category": "Kampus"
+  },
+  {
+    "id": "awal-2",
+    "name": "Fajar Ramadhan",
+    "email": "fajar@example.com",
+    "category": "Teman"
+  }
+]

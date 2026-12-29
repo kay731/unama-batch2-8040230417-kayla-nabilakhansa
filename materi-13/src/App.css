@@ -1,0 +1,58 @@
+* { box-sizing: border-box; }
+
+:root {
+  color-scheme: light;
+  --ink: #42213b;
+  --muted: #765266;
+  --berry: #9a2d68;
+  --berry-dark: #792152;
+  --blush: #fbe5f1;
+  --border: #eac5da;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: radial-gradient(ellipse at 15% 0%, #f9dced, transparent 34rem),
+    radial-gradient(ellipse at 95% 20%, #f0e1fa, transparent 30rem), #fff7fb;
+  color: var(--ink);
+  font: 1rem/1.5 system-ui, sans-serif;
+}
+
+main { max-width: 54rem; margin: 0 auto; padding: clamp(1rem, 5vw, 3rem) 1rem; }
+
+header, section {
+  margin-bottom: 1rem;
+  padding: clamp(1rem, 3vw, 1.6rem);
+  border: 1px solid var(--border);
+  border-radius: 1.25rem;
+  background: #fffafd;
+  box-shadow: 0 .65rem 1.6rem #7729540e;
+}
+
+header { text-align: center; background: linear-gradient(125deg, #fbe0ef, #f3e4fc); }
+header::before { content: "✦"; display: block; color: var(--berry); margin-bottom: .35rem; }
+h1 { margin: 0; font: 500 clamp(2rem, 6vw, 3.25rem)/1.1 Georgia, serif; }
+p { text-align: center; color: var(--muted); }
+
+form { display: flex; flex-wrap: wrap; align-items: end; justify-content: center; gap: .65rem; }
+form label { flex: 1 1 13rem; max-width: 22rem; }
+label { display: grid; min-width: 0; gap: .35rem; font-weight: 650; }
+section > label { max-width: 32rem; margin-inline: auto; }
+
+button, input { min-height: 2.75rem; font: inherit; padding: .45rem .85rem; }
+input { width: 100%; color: var(--ink); background: white; border: 1px solid #c792b1; border-radius: .75rem; }
+button { color: white; background: var(--berry); border: 1px solid var(--berry); border-radius: 999px; cursor: pointer; font-weight: 650; }
+button:hover { background: var(--berry-dark); border-color: var(--berry-dark); }
+form button[type="button"], li button { background: var(--blush); border-color: var(--border); color: var(--berry-dark); }
+form button[type="button"]:hover, li button:hover { background: #f6cce4; }
+:focus-visible { outline: 3px solid #ad5288; outline-offset: 3px; }
+
+ul { max-width: 39rem; margin-inline: auto; padding: 0; list-style: none; }
+li { display: flex; flex-wrap: wrap; gap: .65rem; align-items: center; border-bottom: 1px solid var(--border); padding: .65rem 0; overflow-wrap: anywhere; }
+li span:first-child { flex: 1 1 10rem; }
+.done { text-decoration: line-through; color: var(--muted); }
+
+@media (max-width: 36rem) {
+  form label { flex-basis: 100%; max-width: none; }
+}

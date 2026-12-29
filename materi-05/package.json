@@ -1,0 +1,12 @@
+{
+  "name": "unama-materi-05",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "start": "tailwindcss -i ./src/input.css -o ./src/output.css"
+  },
+  "devDependencies": {
+    "tailwindcss": "4.3.5",
+    "@tailwindcss/cli": "4.3.5"
+  }
+}
