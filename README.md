@@ -4,10 +4,6 @@
 - **NIM** — 8040230417
 - **Kelas** — 8040230417
 
-Setiap materi memuat source dan bukti pengujian. Gunakan Node.js 24 untuk menjalankan tugas Node.js, Tailwind, dan React. Pada PowerShell yang memblokir `npm.ps1`, gunakan `npm.cmd` sebagai pengganti `npm`.
-
-[Panduan pengumpulan mentor](https://github.com/dicky-mentor/tugas-unama-batch-2)
-
 ## Daftar Materi
 
 1. [Profil Mahasiswa](#materi-01---profil-mahasiswa)
