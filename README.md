@@ -2,7 +2,6 @@
 
 - **Nama** — Kayla NabilaKhansa
 - **NIM** — 8040230417
-- **Kelas** — 8040230417
 
 ## Daftar Materi
 
